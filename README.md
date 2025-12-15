@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +72,7 @@ export default defineConfig([
   },
 ])
 ```
+=======
+# Browse-Everything
+This is a non-functional fun website which I used to practice my font-end skills using typescript, React, and TailwindCSS. This project is responsive and has some cool animations.
+>>>>>>> 4ca2be72d17fadbe6097fb379e888b930fbaf0c3
